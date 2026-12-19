@@ -1,0 +1,9 @@
+{'first_name': 'Ned', 'is_alive': True}
+True
+False
+Represents a member of the Stark family.
+Constructor for Stark class.
+Kill the character.
+---
+{'first_name': 'Lyanna', 'is_alive': False}
+Can't instantiate abstract class Character with abstract method __init__
