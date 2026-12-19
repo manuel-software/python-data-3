@@ -1,0 +1,6 @@
+# name | exercise | command (run as `python <command>` in the exercise folder) | what it shows
+abstract     | ex00 | tester.py   | an abstract Character and a Stark that implements it; the abstract class cannot be built
+families     | ex01 | tester.py   | Baratheon and Lannister with their own `__str__` and `__repr__`, and a class method constructor
+diamond      | ex02 | tester.py   | a King that inherits from both families, with properties for eyes and hair
+calculator   | ex03 | tester.py   | a vector calculator overloading +, -, * and /, refusing division by zero
+dotproduct   | ex04 | tester.py   | static methods: dot product, vector sum and difference
